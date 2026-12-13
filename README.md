@@ -1,4 +1,4 @@
 # Myproject-demo
 this is my first project
 <br>
-Author : Piyush Mahindrakar
+Author : piyush mahindrakar
